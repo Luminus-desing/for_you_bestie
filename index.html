@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para mi mejor amiga</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Arial,sans-serif;background:#000;color:white;text-align:center;overflow-x:hidden}
+  section{padding:50px 20px;min-height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;z-index:1}
+  .carta{background:#fff;color:#333;max-width:520px;padding:30px;border-radius:15px;text-align:left;line-height:1.6}
+  .carta h1{text-align:center}
+  .match-pantalla{display:flex;width:100vw;max-width:600px;height:70vh;overflow:hidden;background:black;border-top:8px solid #111;border-bottom:8px solid #111}
+  .match-pantalla img{width:50%;height:100%;object-fit:cover;display:block}
+  .no-canciones{background:#111;border:2px dashed #ff4da6;padding:30px;border-radius:15px;max-width:500px;width:100%}
+  button{background:#ff4da6;color:white;border:0;padding:12px 20px;border-radius:20px;font-size:16px;margin-top:15px}
+  .flor{position:fixed;top:-40px;z-index:0;pointer-events:none;animation:caer linear infinite;opacity:0.9}
+  @keyframes caer{
+    0%{transform:translateY(-40px) rotate(0deg)}
+    100%{transform:translateY(110vh) rotate(360deg)}
+  }
+</style>
+</head>
+<body>
+
+<!-- FLORES QUE CAEN -->
+<script>
+  const flores = ['🌸','🌺','🌷','🌹','💮','🌼'];
+  for(let i=0;i<25;i++){
+    let f = document.createElement('div');
+    f.className = 'flor';
+    f.textContent = flores[Math.floor(Math.random()*flores.length)];
+    f.style.left = Math.random()*100 + 'vw';
+    f.style.fontSize = (18 + Math.random()*22) + 'px';
+    f.style.animationDuration = (4 + Math.random()*5) + 's';
+    f.style.animationDelay = (Math.random()*5) + 's';
+    document.body.appendChild(f);
+  }
+</script>
+
+<!-- 1. CARTA -->
+<section>
+  <div class="carta">
+    <h1>💌 Para mi mejor amiga</h1>
+    <p>Sabes que te quiero mucho, eres lo más importante para mi. Jamás dejes que algo o alguien te haga daño pq no pienso permitirlo, eres una hermana pequeña para mi.</p>
+    <p>Siempre has estado allí conmigo, incluso después de 3 años cuando te bloqueé sin decir nada, no preguntaste, no te enojaste y mucho menos te quejaste, simplemente me aceptaste.</p>
+    <p>Aunque ya no eres una niña como cuando te conocí, para mi siempre serás esa niña pequeña que me presumía que jugaba Genshin y jugaba con Zhongli.</p>
+    <p>Recuerda, en esta vida tú puedes hacer lo que quieras pq yo te respaldaré siempre, pq eres la mujer más importante para mi, siempre te cuidaré y espero siempre tengas la confianza de decirme como te sientes y no te guardes nada.</p>
+    <p>No te tengo apodo JAJAJA, tqm 💜</p>
+    <div style="text-align:center">
+      <button onclick="document.getElementById('match').scrollIntoView({behavior:'smooth'})">Sigue bajando ↓</button>
+    </div>
+  </div>
+</section>
+
+<!-- 2. FOTOS ESTILO PANTALLA PARTIDA -->
+<section id="match" style="padding:0;min-height:auto">
+  <h2 style="padding:20px">⚔️ Nuestra única foto JAJAJA ⚔️</h2>
+  <div class="match-pantalla">
+    <img src="fotos/foto1.jpeg">
+    <img src="fotos/foto2.jpg">
+  </div>
+  <p style="padding:20px">¿Quién gana?</p>
+</section>
+
+<!-- 3. SIN CANCIONES -->
+<section>
+  <div class="no-canciones">
+    <h2>🎵 NUESTRAS CANCIONES 🎵</h2>
+    <h1 style="font-size:38px;margin:10px 0">NO TENEMOS CANCIONES 😭😂</h1>
+    <p>Porque nunca nos ponemos de acuerdo en nada, pero igual somos mejores amigas.</p>
+  </div>
+  <p style="margin-top:30px;max-width:500px">Gracias por seguir aquí después de todo 💜</p>
+</section>
+
+</body>
+</html>
