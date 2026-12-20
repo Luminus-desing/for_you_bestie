@@ -10,8 +10,8 @@
   section{padding:50px 20px;min-height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;z-index:1}
   .carta{background:#fff;color:#333;max-width:520px;padding:30px;border-radius:15px;text-align:left;line-height:1.6}
   .carta h1{text-align:center}
-  .match-pantalla{display:flex;width:100vw;max-width:600px;height:70vh;overflow:hidden;background:black;border-top:8px solid #111;border-bottom:8px solid #111}
-  .match-pantalla img{width:50%;height:100%;object-fit:cover;display:block}
+  .match-pantalla{display:flex;width:100%;max-width:600px;background:black}
+  .match-pantalla img{width:50%;height:auto;object-fit:contain;display:block}
   .no-canciones{background:#111;border:2px dashed #ff4da6;padding:30px;border-radius:15px;max-width:500px;width:100%}
   button{background:#ff4da6;color:white;border:0;padding:12px 20px;border-radius:20px;font-size:16px;margin-top:15px}
   .flor{position:fixed;top:-40px;z-index:0;pointer-events:none;animation:caer linear infinite;opacity:0.9}
@@ -53,20 +53,22 @@
   </div>
 </section>
 
-<!-- 2. FOTOS ESTILO PANTALLA PARTIDA -->
-<div class="match-pantalla">
-  <img src="Foto1.jpeg">
-  <img src="Foto2.jpg">
-</div>
-  <p style="padding:10px">¿Quién gana?</p>
+<!-- 2. FOTOS ESTILO PANTALLA PARTIDA - COMPLETAS -->
+<section id="match" style="padding:0;min-height:auto">
+  <h2 style="padding:20px"></h2>
+  <div class="match-pantalla">
+    <img src="Foto1.jpeg">
+    <img src="Foto2.jpg">
+  </div>
+  <p style="padding:20px">¿Quién gana?</p>
 </section>
- 
+
 <!-- 3. SIN CANCIONES -->
 <section>
   <div class="no-canciones">
-    <h2> NUESTRAS CANCIONES </h2>
-    <h1 style="font-size:38px;margin:10px 0">NO TENEMOS CANCIONES</h1>
-    <p>Porque nunca nos ponemos de acuerdo en nada, pero igual somo mejores amigos</p>
+    <h2>NUESTRAS CANCIONES </h2>
+    <h1 style="font-size:38px;margin:10px 0">NO TENEMOS CANCIONES </h1>
+    <p>Porque nunca nos ponemos de acuerdo en nada, pero igual somos mejores amigos</p>
   </div>
   <p style="margin-top:30px;max-width:500px">Gracias por seguir aquí después de todo 💜</p>
 </section>
